@@ -46,6 +46,8 @@ while (1)
 
     HAL_Delay(100);
 }
+## output 
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/1cd6c46a-9bf4-41d2-9788-068befe40dd9" />
 
 
 
